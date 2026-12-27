@@ -3,7 +3,7 @@
 <!-- BentoBox stats badges: https://download.bentobox.world/admin (Badges tab) -->
 [![Servers](https://download.bentobox.world/badge/TwerkingForTrees/servers.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/TwerkingForTrees/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/TwerkingForTrees/mc.svg)](https://download.bentobox.world/)
 
-[![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
+[![Discord](https://discord.com/api/guilds/272499714048524288/widget.png?style=shield)](https://discord.bentobox.world)
 [![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/TwerkingForTrees)](https://ci.codemc.io/job/BentoBoxWorld/job/TwerkingForTrees/)
 
 **Tired of staring at saplings, waiting for them to grow?** Drop it low and watch them go! TwerkingForTrees is a [BentoBox](https://github.com/BentoBoxWorld/BentoBox) addon that lets players speed up tree growth by twerking (rapidly crouching) near saplings. Because sometimes nature just needs a little encouragement.
